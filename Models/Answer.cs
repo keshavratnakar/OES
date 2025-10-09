@@ -6,6 +6,7 @@ namespace OnlineExamSystem.Models
     [Table("answers")]
     public class Answer
     {
+
         [Key]
         [Column("id")]
         public int Id { get; set; }

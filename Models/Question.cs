@@ -6,6 +6,8 @@ namespace OnlineExamSystem.Models
     [Table("questions")]
     public class Question
     {
+        internal readonly object Exam;
+
         [Key]
         [Column("id")]
         public int Id { get; set; }
