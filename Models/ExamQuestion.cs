@@ -12,17 +12,16 @@ namespace OnlineExamSystem.Models
 
         [Column("exam_id")]
         public int ExamId { get; set; }
+        public Exam Exam { get; set; } 
 
         [Column("question_id")]
         public int QuestionId { get; set; }
+        public Question Question { get; set; }
 
         [Column("seq")]
         public int Seq { get; set; }
 
         [Column("marks_override")]
         public decimal? MarksOverride { get; set; }
-
-        public Exam? Exam { get; set; }
-        public Question? Question { get; set; }
     }
 }

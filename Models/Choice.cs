@@ -12,13 +12,12 @@ namespace OnlineExamSystem.Models
 
         [Column("question_id")]
         public int QuestionId { get; set; }
+        public Question Question { get; set; } = null!;
 
         [Column("content")]
-        public string Content { get; set; } = null!;
+        public string Content { get; set; } = string.Empty;
 
         [Column("is_correct")]
         public bool IsCorrect { get; set; }
-
-        public Question? Question { get; set; }
     }
 }

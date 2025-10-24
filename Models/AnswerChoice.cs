@@ -12,11 +12,10 @@ namespace OnlineExamSystem.Models
 
         [Column("answer_id")]
         public int AnswerId { get; set; }
+        public Answer? Answer { get; set; } = null;
 
         [Column("choice_id")]
         public int ChoiceId { get; set; }
-
-        public Answer? Answer { get; set; }
-        public Choice? Choice { get; set; }
+        public Choice? Choice { get; set; }= null;
     }
 }

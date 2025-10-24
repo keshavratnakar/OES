@@ -12,12 +12,11 @@ namespace OnlineExamSystem.Models
             public int Id { get; set; }
 
             [Column("title")]
-            public string Title { get; set; } = null!;
+            public string Title { get; set; } = string.Empty;
+        [Column("description")]
+        public string? Description { get; set; }
 
-            [Column("description")]
-            public string? Description { get; set; }
-
-            [Column("duration_minutes")]
+        [Column("duration_minutes")]
             public int DurationMinutes { get; set; }
 
             [Column("start_time")]
@@ -26,14 +25,10 @@ namespace OnlineExamSystem.Models
             [Column("end_time")]
             public DateTime? EndTime { get; set; }
 
-            [Column("created_by")]
-            public int? CreatedById { get; set; }
+      
 
-            [Column("is_published")]
-            public bool IsPublished { get; set; } = false;
-
-            public User? CreatedBy { get; set; }
-            public ICollection<ExamQuestion>? ExamQuestions { get; set; }
-        }
+        public ICollection<ExamQuestion> ExamQuestions { get; set; } = new List<ExamQuestion>();
+            public ICollection<Attempt> Attempts { get; set; } = new List<Attempt>();
+    }
     
 }

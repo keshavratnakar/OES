@@ -10,11 +10,13 @@ namespace OnlineExamSystem.Models
         [Column("id")]
         public int Id { get; set; }
 
-        [Column("exam_id")]
-        public int ExamId { get; set; }
-
         [Column("user_id")]
         public int UserId { get; set; }
+        public User User { get; set; } = null!;
+
+        [Column("exam_id")]
+        public int ExamId { get; set; }
+        public Exam Exam { get; set; } = null!;
 
         [Column("started_at")]
         public DateTime StartedAt { get; set; }
@@ -27,9 +29,7 @@ namespace OnlineExamSystem.Models
 
         [Column("score")]
         public decimal? Score { get; set; }
-
-        public Exam? Exam { get; set; }
-        public User? User { get; set; }
-        public ICollection<Answer>? Answers { get; set; }
+        //public int TotalAnswers { get; set; }
+        public ICollection<Answer>? Answers { get; set; } = new List<Answer>();
     }
 }

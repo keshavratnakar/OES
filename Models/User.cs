@@ -5,6 +5,7 @@ namespace OnlineExamSystem.Models
 {
     public class User
     {
+
         [Key]
         [Column("id")]
         public int Id { get; set; }
@@ -21,6 +22,6 @@ namespace OnlineExamSystem.Models
         [Column("role")]
         public string Role { get; set; } = "student";
 
-        public ICollection<Attempt>? Attempts { get; set; }
+        public ICollection<Attempt>? Attempts { get; set; } = new List<Attempt>();
     }
 }
